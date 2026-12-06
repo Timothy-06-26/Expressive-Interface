@@ -166,3 +166,36 @@ transition: background 180ms ease, color 180ms ease;
     box-shadow: 8px 10px 25px rgba(40, 35, 25, 0.08);
     transform: rotate(3deg);
 }
+
+.receipt-card p,
+.receipt-card small {
+    color: var(--muted);
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+receipt-line {
+    height: 5px;
+    background: #e9e4d8;
+    margin: 12px 0;
+}
+
+.receipt-line.short {
+    width: 55%;
+}
+
+.receipt-divider {
+    margin: 18px 0;
+    border-top: 1px dashed #bcb5a9;
+}
+
+.receipt-card strong {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+/* 5 Second scene */
