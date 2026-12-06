@@ -16,4 +16,13 @@ function showScene(sceneToShow, sceneToHide) {
   sceneToShow.classList.add("is-active");
 }
 
-//
+//When users click the exlore button, shows the collection scene.
+
+beginButton.addEventListener("click", function () {
+  showScene(collectionScene, introScene);
+});
+
+//Back button allows users to return to the opening scene.
+backButton.addEventListener("click", function () {
+  showScene(introScene, collectionScene);
+});
