@@ -199,3 +199,50 @@ receipt-line {
 }
 
 /* 5 Second scene */
+.collection-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 60px;
+}
+
+h2 {
+    font-size: clamp(48px, 8vw, 96px);
+}
+
+.example-receipt {
+    transform: rotate(-2deg);
+}
+
+.receipt-question {
+    display: block;
+    margin: 25px 0 12px;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.writing-line {
+    height: 1px;
+    background: var(--line);
+}
+
+.text-button{
+    margin-top: 45px;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.text-button:hover {
+    color: var(--ink);
+}
+
+.site-footer {
+    min-height: 76px;
+    border-top: 1px solid var(--line);
+    
+}
