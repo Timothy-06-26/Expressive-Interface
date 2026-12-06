@@ -50,3 +50,18 @@ button:focus-visible, a:focus-visible {
     letter-spacing: -0.08em;
     font-size: 20px;
 }
+
+main {
+    width: min(1100px, 88%);
+    margin: 0 auto;
+
+}
+
+/* Scene Visibility and Simple Transition*/
+.scene [hidden] {
+    display: none;
+}
+
+.scene {
+    min-height: 100vh;
+}
