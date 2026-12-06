@@ -14,7 +14,56 @@
         </header>
 
         <main>
-            <!---->
+            <!--- Scene 1: a simple introduction with one clear action. -->
+       <section class="scene-intro" id ="intro" aria-labelledby="intro-title">
+                <div class="intro-copy">
+                    <p class="eyebrow">SPENDING, MEMORY & VALUE</p>
+                    <h1 id="intro-title">After the<br><em>receipt.</em></h1>
+                    <p class="intro-text">
+                        We remember what we spend. But do we remember how it made us feel?
+                    </p>
+                    <button class="primary-button" id="begin-button" type="button">
+                        Start exploring <span aria-hidden="true">→</span>
+                    </button>
+                    <p class="small-note">NO BANK DETAILS. JUST A FEW PURCHASES.</p>
+                </div>
+
+                <!--- A small visual detail, made with HTML and CSS. -->
+                <div class="receipt-card" aria-hidden="true">
+                    <p>YOUR RECEIPT</p>
+                    <div class="receipt-line"></div>
+                    <div class="receipt-line short"></div>
+                    <div class="receipt-line"></div>
+                    <div class="receipt-divider"></div>
+                    <strong>VALUE<br>IS MORE THAN<br>A PRICE.</strong>
+                </div>
+            </section>
+
+            <!--- Scene 2: the next step in the experience. -->
+            <section class="scene-collection" id="collection" aria-labelledby="collection-title" hidden>
+                <p class="eyebrow">01 — THE COLLECTION</p>
+                <div class="collection-content">
+                    <div>
+                        <h2 id="collection-title">Think of one thing<br>you <em>bought.</em></h2>
+                        <p class="intro-text">
+                            It doesn't have to be expensive. Just something you remember paying for recently.
+                        </p>
+                    </div>
+
+                    <div class="receipt-card example-receipt" aria-label="Example receipt">
+                        <p>YOUR FIRST RECEIPT</p>
+                        <div class="receipt-divider"></div>
+                        <span class="receipt-question">What was it?</span>
+                        <div class="writing-line"></div>
+                        <small>THE DETAILS COME NEXT.</small>
+                    </div>
+                </div>
+            </section>
+       
+       
+       
+       
+       
         </main>
 
 
