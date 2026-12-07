@@ -59,8 +59,8 @@ main {
 }
 
 /* Scene Visibility and Simple Transition*/
-.scene [hidden] {
-    display: none;
+[hidden] {
+    display: none !important;
 }
 
 .scene {
@@ -85,7 +85,7 @@ animation: appear 450ms ease both;
 
 /* 3. Opening Scene */
 
-.intro{
+.scene-intro{
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -178,7 +178,7 @@ transition: background 180ms ease, color 180ms ease;
     letter-spacing: 0.12em;
 }
 
-receipt-line {
+.receipt-line {
     height: 5px;
     background: #e9e4d8;
     margin: 12px 0;
