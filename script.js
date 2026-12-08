@@ -5,6 +5,8 @@ let introScene = document.querySelector("#intro");
 let collectionScene = document.querySelector("#collection");
 let beginButton = document.querySelector("#begin-button");
 let backButton = document.querySelector("#back-button");
+let collectionContinue = document.querySelector("#collection-continue");
+let feelingScene = document.querySelector("#feeling");
 
 // Find the purchase form and the elements inside the collection
 let purchaseForm = document.querySelector("#purchase-form");
@@ -45,6 +47,12 @@ beginButton.addEventListener("click", function () {
 //Back button allows users to return to the opening scene.
 backButton.addEventListener("click", function () {
   showScene(introScene, collectionScene);
+});
+
+//Continue from Page 2
+collectionContinue.addEventListener("click",function(){
+showScene(feelingScene, collectionScene);
+
 });
 
 //Listen for the form being submitted when the user adds a purchase.
@@ -200,6 +208,11 @@ feelingOptions.forEach(function(button)  {
 selectedFeeling = button.dataset.feeling;
 
 //Highlight the selected button
+feelingOptions.forEach(function(option){
+  option.classList.remove("selected")
+});
+
+//Highlight the newly selected feeling.
 button.classList.add("selected");
 
 
