@@ -69,7 +69,7 @@ main {
     padding: 70px 0;
 }
 
-.scene-active {
+.is-active {
 animation: appear 450ms ease both;
 }
 
@@ -248,17 +248,24 @@ transition: background 180ms ease, color 180ms ease;
 }
 
 .form-field label {
-    width: 100%;
-    min-height: 44px;
-    padding:10px 12px;
-    border: 1px solid var(--line);
-    border-radius: 0;
-    font-size: 14px;
-    background: transparent;
+   font-size: 13px;
+   color: var(--muted);
 }
 
-.form-field input::placeholder {
-    color: #aaa49a;
+.form-field input{
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    font: inherit;
+    color: var(--ink)
+}
+
+.form-field input:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
 /*Amount input with currency symbol*/
@@ -436,7 +443,7 @@ h2 {
     
 }
 
-@media (max-width: 760){
+@media (max-width: 760px){
     .scene-intro{
         flex-direction: column;
         align-items: flex-start;
@@ -444,7 +451,7 @@ h2 {
         gap: 45px;
     }
 
-    .intro-receipt{
+    .receipt-card{
         align-self: center;
     }
 
