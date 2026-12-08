@@ -354,6 +354,28 @@ transition: background 180ms ease, color 180ms ease;
     animation: receipt-in 250ms ease both;
 }
 
+.purchase-receipt-info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.purchase-receipt-name{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.purchase-receipt-label{
+    color:var(--muted);
+    font-size: 9px;
+    letter-spacing: 0.1em;
+}
+
+.purchase-receipt-amount{
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
 /* Remove purchase button */
 
 .remove-purchase-button{
