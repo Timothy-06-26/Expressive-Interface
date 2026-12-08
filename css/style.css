@@ -25,6 +25,15 @@ body {
 button, a {
     font: inherit;
     color: inherit;
+     display: inline-flex;
+align-items: center;
+gap: 34px;
+padding: 12px 24px;
+border: 1px solid var(--ink);
+background: transparent;
+cursor: pointer;
+font-size: 12px;
+transition: background 180ms ease, color 180ms ease;
 }
 
 button:focus-visible, a:focus-visible {
