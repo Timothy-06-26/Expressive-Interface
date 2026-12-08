@@ -97,7 +97,7 @@ animation: appear 450ms ease both;
     max-width: 620px;
 }
 
-.eyebrow{
+.stage{
     margin: 0 0 24px;
     color: var(--muted);
     font-size: 10px;
