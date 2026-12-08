@@ -1,5 +1,5 @@
-// After the receipt
-// The javascript is for the transitions between the 2 scenes
+
+// This file is for the transitions between scenes
 
 let introScene = document.querySelector("#intro");
 let collectionScene = document.querySelector("#collection");
@@ -7,6 +7,8 @@ let beginButton = document.querySelector("#begin-button");
 let backButton = document.querySelector("#back-button");
 let collectionContinue = document.querySelector("#collection-continue");
 let feelingScene = document.querySelector("#feeling");
+let reflectionScene = document.querySelector("#reflection");
+
 
 // Find the purchase form and the elements inside the collection
 let purchaseForm = document.querySelector("#purchase-form");
@@ -224,8 +226,35 @@ feelingContinue.disabled = false;
 
 });
 
+let reflectionTotal = document.querySelector("#reflection-total");
+let reflectionFeeling = document.querySelector("#reflection-feeling");
+let reflectionMessage = document.querySelector("#reflection-message");
+let restartButton = document.querySelector("#restart-button");
+
 //Continue to Scene 4
 
 feelingContinue.addEventListener("click", function () {
-  showScene("reflection");
+  
+let total = 0;
+
+purchases.forEach(function(purchase){
+  total = total + purchase.amount;
+});
+
+reflectionTotal.textContent = "$" + total.toFixed(2);
+
+reflectionFeeling.textContent = selectedFeeling;
+
+if (selectedFeeling === "Worth it") {
+  reflectionMessage.textContent =
+  "You feel that your purchases were worth it and brought you value. Always remember why you wanted them"
+}else if (selectedFeeling === "Regret") {
+  reflectionMessage.textContent =
+  "Looking back can help you figure out"
+}
+
+showScene(reflectionScene, feelingScene);
+
+
+
 });
