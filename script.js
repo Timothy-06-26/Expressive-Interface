@@ -185,3 +185,34 @@ function removePurchase(purchaseId) {
 //Display the empty state and zero total when the page first loads.
 displayPurchases();
 
+//Scene 3: The feeling
+
+let selectedFeeling = null
+
+let feelingOptions = document.querySelectorAll(".feeling-option");
+let feelingContinue = document.getElementById("feeling-continue");
+
+//Detect when a feeling is selected
+feelingOptions.forEach(function(button)  {
+
+  button.addEventListener("click", function () {
+
+selectedFeeling = button.dataset.feeling;
+
+//Highlight the selected button
+button.classList.add("selected");
+
+
+//Enabling the continue button
+
+feelingContinue.disabled = false;
+
+  });
+
+});
+
+//Continue to Scene 4
+
+feelingContinue.addEventListener("click", function () {
+  showScene("reflection");
+});
