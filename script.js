@@ -46,3 +46,53 @@ beginButton.addEventListener("click", function () {
 backButton.addEventListener("click", function () {
   showScene(introScene, collectionScene);
 });
+
+//Listen for the form being submitted when the user adds a purchase.
+purchaseForm.addEventListener("submit", function (event) {
+//Stop the browser from refreshing the page after form submission.
+event.preventDefault();
+
+//Read the values entered into the two form fields
+let purchaseName = purchaseNameInput.value.trim();
+let purchaseAmount = Number(purchaseAmountInput.value);
+
+//Check that the name and amount are valid before saving the purchase.
+if (purchaseName === "" || !Number.isFinite(purchaseAmount) || purchaseAmount <= 0) {
+  return;
+}
+
+//Creating an object to represent this purchase.
+
+Let newPurchase = {
+  id: nextPurchaseId,
+  name: purchaseName,
+  amount: purchaseAmount,
+  category: null
+};
+
+//Add the new purchase object to the purchases array.
+
+purchases.push(newPurchase);
+
+//Increase the ID so the next purchase has a different one.
+nextPurchaseId = nextPurchaseId + 1
+
+//Update the receipts and total shown on the page.
+displayPurchases();
+
+//Clear the form so the user can add another purchase.
+purchaseForm.reset();
+purchaseNameInput.focus();
+});
+
+//Create and display a receipt for every purchase in the array.
+function displayPurchases() {
+  // Remove the previous receipt elements before drawing the updated list.
+  purchaseList.innerHTML = "";
+}
+
+//Show the empty message only when there are no purchases.
+
+emptyPurchasesMessage.hidden = purchases.length > 0;
+
+//Go through every purchase in the array, one at a time.
