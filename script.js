@@ -63,7 +63,7 @@ if (purchaseName === "" || !Number.isFinite(purchaseAmount) || purchaseAmount <=
 
 //Creating an object to represent this purchase.
 
-Let newPurchase = {
+let newPurchase = {
   id: nextPurchaseId,
   name: purchaseName,
   amount: purchaseAmount,
@@ -89,10 +89,95 @@ purchaseNameInput.focus();
 function displayPurchases() {
   // Remove the previous receipt elements before drawing the updated list.
   purchaseList.innerHTML = "";
-}
+
 
 //Show the empty message only when there are no purchases.
 
 emptyPurchasesMessage.hidden = purchases.length > 0;
 
 //Go through every purchase in the array, one at a time.
+purchases.forEach(function (purchase) {
+  //Create the main receipt container.
+  let receipt = document.createElement("article");
+  receipt.classList.add ("purchase-receipt");
+
+  //Create a container for the purchase name and small receipt label.
+  let receiptInfo = document.createElement("div");
+  receiptInfo.classList.add("purchase-receipt-info");
+  
+ // Creating and fill in the purchase name.
+   let name = document.createElement("span");
+   name.classList.add("purchase-receipt-name");
+   name.textContent = purchase.name;
+
+  // Creating a small label beneath the purchase name.
+   let label = document.createElement("span");
+  label.classList.add("purchase-receipt-label");
+  label.textContent = "RECORDED PURCHASE";
+
+  // Creating and fill in the purchase amount.
+        let amount = document.createElement("span");
+        amount.classList.add("purchase-receipt-amount");
+        amount.textContent = "$" + purchase.amount.toFixed(2);
+
+  //Creating a button that removes this purchase from the collection.
+  let removeButton =  document.createElement("button");
+  removeButton.classList.add("remove-purchase-button");
+  removeButton.type = "button";
+  removeButton.textContent = "Remove";
+  removeButton.setAttribute("aria-label", "Remove" + purchase.name);
+
+  //When Remove is clicked, call the function with this purchase's ID.
+  removeButton.addEventListener("click", function () {
+    removePurchase(purchase.id);
+
+  });
+
+  //Put the name and label inside their information container.
+  receiptInfo.appendChild(name);
+  receiptInfo.appendChild(label);
+
+  //Put all the receipt parts inside the main receipt container.
+  receipt.appendChild(receiptInfo);
+  receipt.appendChild(amount);
+  receipt.appendChild(removeButton);
+
+  //Add the finished receipt to the page.
+  purchaseList.appendChild(receipt);
+
+});
+
+//Update the number of purchases and the total amount.
+updatePurchaseSummary(); 
+
+}
+
+//Updating the purchase count and total displayed below the receipts.
+function updatePurchaseSummary() {
+// the total at Zero each time we recalculate it.
+  let total = 0;
+
+//Display the number of purchases with the correcct singular or plural word.
+if (purchases.length === 1) {
+  purchaseCount.textContent = "1 purchase";
+} else {
+  purchaseCount.textContent = purchase.length + "purchases";
+}
+
+//Display the total withh two decimals places.
+purchaseTotal.textContent = "$" + total.toFixed(2);
+}
+
+//Remove a purchase by keeping every item except the one with the selected ID.
+function removePurchase(purchaseId) {
+  purchases = purchase.filter(function (purchase) {
+    return purchase.id !== purchaseId;
+  });
+
+  //Redraw the receipts and recalculate the total.
+  displayPurchases();
+}
+
+//Display the empty state and zero total when the page first loads.
+displayPurchases();
+
