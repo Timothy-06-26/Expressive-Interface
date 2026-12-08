@@ -252,7 +252,7 @@ if (selectedFeeling === "Worth it") {
 
 }else if (selectedFeeling === "Regret") {
   reflectionMessage.textContent =
-  "Looking back can help you figure out";
+  "Looking back can help you figure out which purchases would be worth it next time!";
 } else {
 
   reflectionMessage.textContent = 
