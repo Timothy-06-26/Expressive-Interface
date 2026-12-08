@@ -292,6 +292,40 @@ transition: background 180ms ease, color 180ms ease;
     margin-top: 2px;
 }
 
+/* Purchase list heading */
+
+.purchase-list-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 34px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #bcb5a9;
+}
+
+.purchase-list-heading p{
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.purchase-list-heading span{
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.empty-message {
+    margin: 18px 0;
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
 h2 {
     font-size: clamp(48px, 8vw, 96px);
 }
