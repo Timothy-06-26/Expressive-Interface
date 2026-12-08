@@ -157,11 +157,15 @@ function updatePurchaseSummary() {
 // the total at Zero each time we recalculate it.
   let total = 0;
 
+  purchases.forEach(function (purchase){
+    total = total + purchase.amount;
+  });
+
 //Display the number of purchases with the correcct singular or plural word.
 if (purchases.length === 1) {
   purchaseCount.textContent = "1 purchase";
 } else {
-  purchaseCount.textContent = purchase.length + "purchases";
+  purchaseCount.textContent = purchases.length + " purchases";
 }
 
 //Display the total withh two decimals places.
@@ -170,7 +174,7 @@ purchaseTotal.textContent = "$" + total.toFixed(2);
 
 //Remove a purchase by keeping every item except the one with the selected ID.
 function removePurchase(purchaseId) {
-  purchases = purchase.filter(function (purchase) {
+  purchases = purchases.filter(function (purchase) {
     return purchase.id !== purchaseId;
   });
 
