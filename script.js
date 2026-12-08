@@ -202,8 +202,6 @@ let feelingContinue = document.getElementById("feeling-continue");
 
 //Detect when a feeling is selected
 feelingOptions.forEach(function(button)  {
-Regret
-
   button.addEventListener("click", function () {
 
 selectedFeeling = button.dataset.feeling;
