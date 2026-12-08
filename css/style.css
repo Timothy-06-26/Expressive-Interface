@@ -64,11 +64,6 @@ main {
     display: none !important;
 }
 
-.scene {
-    min-height: 100vh;
-    padding: 70px 0;
-}
-
 .is-active {
 animation: appear 450ms ease both;
 }
@@ -215,9 +210,7 @@ transition: background 180ms ease, color 180ms ease;
 }
 
 /* Scene 2: purchase collection */
-.collection-copy {
-    padding-top: 12px;
-}
+
 
 .collection-note{
     max-width: 330px;
@@ -272,36 +265,6 @@ transition: background 180ms ease, color 180ms ease;
     outline-offset: 2px;
 }
 
-/*Amount input with currency symbol*/
-
-.amount-input{
-    display: flex;
-    align-items: center;
-    border: 1px solid var(--line);
-}
-
-.amount-input span{
-    padding-left: 12px;
-    color: var(--muted);
-}
-
-.amount-input input{
-    border: 0;
-}
-
-.amount-input:focus-within{
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-}
-
-.amount-input input:focus-visible{
-    outline: none;
-}
-
-.add-button{
-    align-self: flex-start;
-    margin-top: 2px;
-}
 
 /* Purchase list heading */
 
@@ -433,9 +396,6 @@ h2 {
     font-size: clamp(48px, 8vw, 96px);
 }
 
-.example-receipt {
-    transform: rotate(-2deg);
-}
 
 .receipt-question {
     display: block;
@@ -444,10 +404,6 @@ h2 {
     font-size: 21px;
 }
 
-.writing-line {
-    height: 1px;
-    background: var(--line);
-}
 
 .text-button{
     display: inline-flex;
