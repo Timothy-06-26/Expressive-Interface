@@ -563,3 +563,67 @@ h2 {
 #collection-continue{
     margin-top: 20px;
 }
+
+/* Scene 4 */
+
+.scene-reflection{
+    min-height: 100vh;
+    padding: 70px 0;
+}
+
+.reflection-content{
+    max-width: 650px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.reflection-content .intro-text{
+    margin: 25px auto;
+}
+
+.reflection-card{
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--receipt);
+    border: 1px solid var(--line);
+    box-shadow: 8px 10px 25px rgba(40, 35, 25, 0.05);
+}
+
+.reflection-card p{
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 0.13em;
+}
+
+.reflection-card strong{
+    display: block;
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.reflection-divider{
+    margin: 25px 0;
+    border-top: 1px dashed var(--line);
+}
+
+.reflection-message{
+    max-width: 420px;
+    margin: 30px auto;
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .reflection-content{
+        margin: 45px auto;
+    }
+
+    .reflection-card{
+        padding: 22px;
+    }
+}
