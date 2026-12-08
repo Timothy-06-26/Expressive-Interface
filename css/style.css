@@ -487,3 +487,69 @@ h2 {
         padding: 22px;
     }
 }
+
+/* Scene 3: The feeling */
+
+.scene-feeling{
+    min-height: 100vh;
+    padding: 70px 0;
+}
+
+.feeling-content{
+    max-width: 650px;
+    margin: 80px auto 0;
+    text-align: center;
+}
+
+.feeling-content h2{
+    font-size: clamp(48px,8vw,80px);
+}
+
+.feeling-content .intro-text{
+    margin: 30px auto;
+}
+
+.feeling-options{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.feeling-option{
+    min-width: 120px;
+    padding: 16px 22px;
+    border: 1px solid var(--line);
+    background: transparent;
+    cursor: pointer;
+    transition: background 180ms ease, color 180ms ease;
+}
+
+.feeling-option:hover,
+.feeling-option.selected{
+    background: var(--ink);
+    color: var(--paper);
+}
+
+#feeling-continue:disabled{
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Mobile Layout Scene 3 */
+
+@media (max-width: 760px){
+    .feeling-content{
+        margin-top: 45px;
+    }
+
+    .feeling-options{
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .feeling-option{
+        width: 100%
+    }
+}
