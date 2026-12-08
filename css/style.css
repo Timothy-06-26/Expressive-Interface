@@ -210,6 +210,10 @@ transition: background 180ms ease, color 180ms ease;
     margin-top: 48px;
 }
 
+#collection-continue{
+    margin-top: 25px;
+}
+
 /* Scene 2: purchase collection */
 .collection-copy {
     padding-top: 12px;
@@ -556,7 +560,7 @@ h2 {
     }
 
     .feeling-option{
-        width: 100%
+        width: 100%;
     }
 }
 

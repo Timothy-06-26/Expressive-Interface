@@ -246,15 +246,25 @@ reflectionTotal.textContent = "$" + total.toFixed(2);
 reflectionFeeling.textContent = selectedFeeling;
 
 if (selectedFeeling === "Worth it") {
+
   reflectionMessage.textContent =
-  "You feel that your purchases were worth it and brought you value. Always remember why you wanted them"
+  "You feel that your purchases were worth it and brought you value. Always remember why you wanted them";
+
 }else if (selectedFeeling === "Regret") {
   reflectionMessage.textContent =
-  "Looking back can help you figure out"
+  "Looking back can help you figure out";
+} else {
+
+  reflectionMessage.textContent = 
+  "Spending doesn't have to be that deep, not everything needs a second thought.";
 }
 
 showScene(reflectionScene, feelingScene);
 
+});
 
+//Restart the experience
 
+restartButton.addEventListener("click", function () {
+  showScene(introScene, reflectionScene);
 });
