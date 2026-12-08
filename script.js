@@ -1,6 +1,4 @@
 
-// This file is for the transitions between scenes
-
 let introScene = document.querySelector("#intro");
 let collectionScene = document.querySelector("#collection");
 let beginButton = document.querySelector("#begin-button");
@@ -40,7 +38,7 @@ function showScene(sceneToShow, sceneToHide) {
   sceneToShow.classList.add("is-active");
 }
 
-//When users click the exlore button, shows the collection scene.
+//When users click the explore button, shows the collection scene.
 
 beginButton.addEventListener("click", function () {
   showScene(collectionScene, introScene);
@@ -80,7 +78,7 @@ let newPurchase = {
   category: null
 };
 
-//Add the new purchase object to the purchases array.
+//the push method here, pushes the new purchase object to the purchases array.
 
 purchases.push(newPurchase);
 
@@ -204,12 +202,13 @@ let feelingContinue = document.getElementById("feeling-continue");
 
 //Detect when a feeling is selected
 feelingOptions.forEach(function(button)  {
+Regret
 
   button.addEventListener("click", function () {
 
 selectedFeeling = button.dataset.feeling;
 
-//Highlight the selected button
+//Clears selection of previous option after a new one is selected.
 feelingOptions.forEach(function(option){
   option.classList.remove("selected")
 });
